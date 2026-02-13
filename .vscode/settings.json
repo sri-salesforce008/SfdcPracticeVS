@@ -6,5 +6,7 @@
     "**/.sfdx": true
   },
   "xml.preferences.showSchemaDocumentationType": "none",
-  "salesforcedx-vscode-core.push-or-deploy-on-save.preferDeployOnSave": true
+  "salesforcedx-vscode-core.push-or-deploy-on-save.preferDeployOnSave": false,
+  "salesforcedx-vscode-core.push-or-deploy-on-save.showOutputPanel": false,
+  "salesforcedx-vscode-core.show-cli-success-msg": false
 }
